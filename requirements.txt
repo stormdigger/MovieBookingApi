@@ -1,0 +1,6 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+python-decouple
+mysqlclient
