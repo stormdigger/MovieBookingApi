@@ -118,6 +118,7 @@ Before you begin, ensure you have the following installed:
 
 ```
 git clone https://github.com/stormdigger/MovieBookingApi
+cd MovieBookingApi
 ```
 
 
